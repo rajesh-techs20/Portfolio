@@ -16,6 +16,10 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
 </head>
 
 <body>
@@ -307,78 +311,70 @@
         <p>Courses, achievements and certifications</p>
     </div>
 
-    <div class="certificates-container">
+    <div class="swiper certificateSwiper">
+        <div class="swiper-wrapper">
 
-        <div class="certificate-card">
-            <img src="infosys.jpg.jpeg" alt="Certificate 1">
-
-            <div class="certificate-content">
-                <h3>Electronic circuits and number Systems</h3>
-                <p>Issued by: Infosys Springboard</p>
-                <span>2025</span>
-
-                <a href="infosys.jpg.jpeg" target="_blank" class="certificate-btn">
-                    View Certificate
-                </a>
+            <div class="swiper-slide">
+                <div class="certificate-card">
+                    <img src="infosys.jpg.jpeg" alt="Certificate">
+                    <div class="certificate-content">
+                        <h3>Electronic Circuits and Number Systems</h3>
+                        <p>Issued by: Infosys Springboard</p>
+                        <span>2025</span>
+                        <a href="infosys.jpg.jpeg" target="_blank" class="certificate-btn">View Certificate</a>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="certificate-card">
-            <img src="iitb.jpg.jpeg" alt="Certificate 2">
-
-            <div class="certificate-content">
-                <h3>RDBMS Postgree SQL</h3>
-                <p>Issued by: EduPyramids,SINE,IIT Bombay </p>
-                <span>2026</span>
-
-                <a href="iitb.jpg.jpeg" target="_blank" class="certificate-btn">
-                    View Certificate
-                </a>
+            <div class="swiper-slide">
+                <div class="certificate-card">
+                    <img src="iitb.jpg.jpeg" alt="Certificate">
+                    <div class="certificate-content">
+                        <h3>RDBMS PostgreSQL</h3>
+                        <p>Issued by: EduPyramids, SINE, IIT Bombay</p>
+                        <span>2026</span>
+                        <a href="iitb.jpg.jpeg" target="_blank" class="certificate-btn">View Certificate</a>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="certificate-card">
-            <img src="intern.jpg.jpeg" alt="Certificate 3">
-
-            <div class="certificate-content">
-                <h3>Web Development</h3>
-                <p>Issued by: Qskill</p>
-                <span>2026</span>
-
-                <a href="intern.jpg.jpeg" target="_blank" class="certificate-btn">
-                    View Certificate
-                </a>
+            <div class="swiper-slide">
+                <div class="certificate-card">
+                    <img src="intern.jpg.jpeg" alt="Certificate">
+                    <div class="certificate-content">
+                        <h3>Web Development</h3>
+                        <p>Issued by: QSkill</p>
+                        <span>2026</span>
+                        <a href="intern.jpg.jpeg" target="_blank" class="certificate-btn">View Certificate</a>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="certificate-card">
-            <img src="iitb2.jpg.jpeg" alt="Certificate 3">
-
-            <div class="certificate-content">
-                <h3>LaTex Training</h3>
-                <p>Issued by: EduPyramids,SINE,IIT Bombay </p>
-                <span>2026</span>
-
-                <a href="iitb2.jpg.jpeg" target="_blank" class="certificate-btn">
-                    View Certificate
-                </a>
+            <div class="swiper-slide">
+                <div class="certificate-card">
+                    <img src="iitb2.jpg.jpeg" alt="Certificate">
+                    <div class="certificate-content">
+                        <h3>LaTeX Training</h3>
+                        <p>Issued by: EduPyramids, SINE, IIT Bombay</p>
+                        <span>2026</span>
+                        <a href="iitb2.jpg.jpeg" target="_blank" class="certificate-btn">View Certificate</a>
+                    </div>
+                </div>
             </div>
-        </div>
 
-        <div class="certificate-card">
-            <img src="in.jpg.jpeg" alt="Certificate 3">
-
-            <div class="certificate-content">
-                <h3>BJT Certificate</h3>
-                <p>Issued by: Infosys Springboard </p>
-                <span>2025</span>
-
-                <a href="in.jpg.jpeg" target="_blank" class="certificate-btn">
-                    View Certificate
-                </a>
+            <div class="swiper-slide">
+                <div class="certificate-card">
+                    <img src="in.jpg.jpeg" alt="Certificate">
+                    <div class="certificate-content">
+                        <h3>BJT Certificate</h3>
+                        <p>Issued by: Infosys Springboard</p>
+                        <span>2025</span>
+                        <a href="in.jpg.jpeg" target="_blank" class="certificate-btn">View Certificate</a>
+                    </div>
+                </div>
             </div>
-        </div>
 
+        </div>
     </div>
 </section>
 
@@ -538,6 +534,30 @@
 </button>
 
 <script src="scr.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+const swiper = new Swiper(".certificateSwiper", {
+    loop: true,
+    autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+    },
+    spaceBetween: 30,
+    grabCursor: true,
+    breakpoints: {
+        0: {
+            slidesPerView: 1
+        },
+        768: {
+            slidesPerView: 2
+        },
+        1024: {
+            slidesPerView: 3
+        }
+    }
+});
+</script>
 
 </body>
 
