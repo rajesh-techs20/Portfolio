@@ -713,13 +713,17 @@ header{
     padding:100px 20px;
 }
 
-.certificates-container{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
-    gap:30px;
+.certificateSwiper{
+    padding:20px 0 50px;
+}
+
+.swiper-slide{
+    display:flex;
+    justify-content:center;
 }
 
 .certificate-card{
+    width:100%;
     background:var(--card-bg);
     border:1px solid var(--border);
     border-radius:var(--radius);
@@ -738,7 +742,7 @@ header{
     width:100%;
     height:220px;
     object-fit:cover;
-    transition:.5s ease;
+    transition:.5s;
 }
 
 .certificate-card:hover img{
@@ -750,7 +754,7 @@ header{
 }
 
 .certificate-content h3{
-    font-size:1.4rem;
+    font-size:1.3rem;
     margin-bottom:12px;
 }
 
@@ -761,9 +765,8 @@ header{
 
 .certificate-content span{
     display:inline-block;
-    margin-bottom:25px;
+    margin-bottom:20px;
     color:var(--primary);
-    font-size:.95rem;
     font-weight:600;
 }
 
