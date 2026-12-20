@@ -1,0 +1,27 @@
+{
+  "name": "rajesh-gr-portfolio",
+  "version": "1.0.0",
+  "description": "Rajesh G R — interactive personal portfolio and static GitHub Pages build",
+  "scripts": {
+    "test": "node tests/smoke.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node scripts/stage.mjs",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "gsap": "3.13",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.180.0",
+    "playwright-core": "1.56",
+    "prettier": "^3.10.3",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true
+}
